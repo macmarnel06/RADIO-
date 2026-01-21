@@ -3,7 +3,6 @@ public class RadioCarro implements Radio {
     boolean encendido;
     boolean fm;
     double estacion;
-    boolean culo;
 
     double[] botonesFM;
     double[] botonesAM;
