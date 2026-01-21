@@ -25,10 +25,6 @@ public class RadioCarro implements Radio {
         encendido = true;
     }
 
-    public void tuculo() {
-        culo = true;
-    }
-
     public void apagarRadio() {
         encendido = false;
     }
